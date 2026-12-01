@@ -1,31 +1,24 @@
-<!-- Add your own anime/game animation files to the profile repository:
-     assets/anime-neon-scene.webp  — wide 3D-style animated hero scene
-     assets/character-run.gif      — original anime-inspired character running
-     assets/character-build.gif   — original character building/coding
-     assets/character-win.gif     — original character celebrating a completed level
--->
-
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:100B25,35:392A8F,70:0E7490,100:EC4899&height=210&section=header&text=Abhishek%20Sharma&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=FULL-STACK%20%7C%20AI%2FML%20%7C%20CLOUD%20%26%20DEVOPS&descAlignY=59&descSize=15"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,35:312E81,70:0E7490,100:DB2777&height=200&section=header&text=Abhishek%20Sharma&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=B.Tech%20CSE%20%7C%20Full-Stack%20%7C%20AI%2FML&descAlignY=60&descSize=15"
   width="100%"
-  alt="Abhishek Sharma profile banner"
+  alt="Abhishek Sharma — developer profile"
 />
 
 <br/>
 
 <img
-  src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=2600&pause=750&color=67E8F9&center=true&vCenter=true&width=700&lines=Building+real-world+projects.;Exploring+AI%2FML%2C+Cloud%2C+and+DevOps.;Designing+with+UI%2FUX+in+mind.;Inspired+by+games+and+anime."
-  alt="Animated developer introduction"
+  src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=2600&pause=800&color=67E8F9&center=true&vCenter=true&width=680&lines=Building+projects+with+purpose.;Exploring+AI%2FML%2C+Cloud%2C+and+DevOps.;Interested+in+UI%2FUX%2C+games%2C+and+anime."
+  alt="Animated introduction"
 />
 
 <br/><br/>
 
 <img
-  src="./assets/anime-neon-scene.webp"
-  width="90%"
-  alt="Looping 3D-style anime-inspired neon city"
+  src="https://media1.tenor.com/m/6oxX_Ek8_8IAAAAd/cyberpunk-edgerunners-anime.gif"
+  width="72%"
+  alt="Neon cyberpunk anime scene"
 />
 
 <br/><br/>
@@ -44,26 +37,24 @@
 
 ## 👋 About Me
 
-🎓 **B.Tech Computer Science student** at IILM University, Greater Noida  
-💻 Learning through full-stack, AI/ML, and real-world projects  
-☁️ Exploring cloud, DevOps, and scalable systems  
-🧠 Strengthening DSA and core computer science  
-🎨 Interested in UI/UX, game interfaces, and anime-inspired art direction
+🎓 B.Tech Computer Science student at **IILM University, Greater Noida**  
+💻 Developing my full-stack skills through academic and independent projects  
+🤖 Exploring AI/ML, cloud, DevOps, and scalable systems  
+🧠 Practicing DSA and core computer science  
+🎨 Interested in UI/UX and game-inspired visual design
 
-## 🗺️ Current Quest Log
+## 🧭 Current Focus
 
-| Quest | Focus |
-| --- | --- |
-| 🧩 **Build** | Practical full-stack and AI/ML projects |
-| 🧠 **Level up** | DSA, problem solving, and computer science fundamentals |
-| ☁️ **Explore** | Cloud, DevOps, and scalable systems |
-| 🎨 **Design** | Clear interfaces with game-inspired details |
+| 🛠️ Building | 🧠 Learning | 🎨 Exploring |
+| --- | --- | --- |
+| Practical full-stack projects | DSA and computer science fundamentals | UI/UX and game interfaces |
+| AI/ML experiments | Cloud and DevOps | Anime-inspired visual direction |
 
 ## 🚀 Featured Projects
 
 ### 🆘 [MeshSOS — Emergency Mesh & Responder System](https://github.com/AbhishekxSharma06/Mess-Networking)
 
-An emergency SOS mesh communication project with an offline-aware workflow and a real-time responder dashboard.
+An emergency SOS mesh communication project with offline-aware workflows and a real-time responder dashboard.
 
 `React` `Node.js` `Leaflet` `WebSockets`
 
@@ -73,69 +64,38 @@ A responsive weather dashboard with city search, current conditions, hourly and 
 
 `JavaScript` `Tailwind CSS` `Open-Meteo`
 
-## 🧰 Tech Stack
+## 🧰 Technologies
 
-**Languages**  
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-**Web, backend & data**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**Cloud, tools & design**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-## 🎞️ Character Motion
+## 🎮 Game & Anime Inspiration
 
-<!-- Use original or licensed character loops with a consistent art style. -->
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="./assets/character-run.gif" width="115" alt="Anime-inspired character running" />
-      <br/><b>🏃 Explore</b>
-    </td>
-    <td align="center" width="33%">
-      <img src="./assets/character-build.gif" width="115" alt="Anime-inspired character building a project" />
-      <br/><b>🛠️ Create</b>
-    </td>
-    <td align="center" width="33%">
-      <img src="./assets/character-win.gif" width="115" alt="Anime-inspired character celebrating" />
-      <br/><b>✨ Ship</b>
-    </td>
-  </tr>
-</table>
-
-## 📊 GitHub Stats
+I enjoy expressive characters, vivid worlds, and memorable game interfaces. That visual storytelling inspires the UI/UX ideas I want to bring into my projects.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AbhishekxSharma06&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhishekxSharma06&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img
+  src="https://media1.tenor.com/m/FG9V2ilwkXgAAAAd/anime-run.gif"
+  width="170"
+  alt="Anime character running"
+/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=AbhishekxSharma06&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<sub>🏃 Explore &nbsp; ✨ Create &nbsp; 🚀 Keep building</sub>
 
 </div>
-
-## 🎮 Anime, Games & UI/UX
-
-I enjoy the visual storytelling in anime and games, especially expressive characters, vivid worlds, and memorable interfaces. I’m learning to bring that energy into software while keeping projects clear and easy to use.
 
 ## 🌐 Find Me
 
@@ -153,6 +113,5 @@ I enjoy the visual storytelling in anime and games, especially expressive charac
 </a>
 
 <div align="center">
-  <br/>
-  <sub>🌱 Learn · 🛠️ Build · 🚀 Keep moving</sub>
+  <sub>🌱 Learn · 🛠️ Build · ✨ Improve</sub>
 </div>
