@@ -1,82 +1,18 @@
-<div align="center">
+# 💫 About Me:
+👋 Hi, I'm Abhishek Sharma<br><br>🎓 B.Tech CSE Student @ IILM University, Greater Noida<br>🤖 AI/ML & Full-Stack Devops Engineering Enthusiast<br>💻 Full-Stack Developer in Progress<br>☁️ Exploring Cloud, DevOps & Scalable Systems<br>🔗 Exploring Blockchain & Web3<br>🚀 Building Real-World & Impact-Driven Projects<br>🏆 Hackathon | Innovation | Problem Solving<br>🧠 Strengthening DSA & Core Computer Science<br>🌱 Learn. Build. Innovate. Repeat.<br>🎯 Aspiring AI/ML & Full-Stack Devops Engineer
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,55:263B78,100:087E8B&height=170&section=header&text=Abhishek%20Sharma&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Full-Stack%20%7C%20AI%2FML&descAlignY=63&descSize=14"
-  width="100%"
-  alt="Abhishek Sharma developer profile banner"
-/>
 
-<br/>
+## 🌐 Socials:
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/abhishek_0631_00012) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@abhishek.sharma_06) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/abhishek-sharma-35bb94328/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Abhishekse3106) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abhishek.se06@gmail.com) 
 
-<img
-  src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmY0dm9pN3B5bHg5Nmg3NHdpN2d2NTZwc2V1OXRia2V2dGd5dDIzaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fXkyrxWvMWCmin0Fwc/giphy.gif"
-  width="560"
-  alt="Cyberpunk anime character walking through a neon city"
-/>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/abhishek-sharma-35bb94328/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="mailto:abhishek.se06@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-</div>
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![CrateDB](https://img.shields.io/badge/CrateDB-009DC7?style=for-the-badge&logo=CrateDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=AbhishekxSharma06&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=AbhishekxSharma06&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=AbhishekxSharma06&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=AbhishekxSharma06&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## About
-
-I’m a B.Tech Computer Science student at **IILM University, Greater Noida**. I’m building full-stack projects while exploring AI/ML, cloud, and DevOps. I care about making software useful and interfaces easy to understand.
-
-## Selected Projects
-
-### [MeshSOS — Emergency Mesh & Responder System](https://github.com/AbhishekxSharma06/Mess-Networking)
-
-An emergency SOS communication project with offline-aware workflows and a real-time responder dashboard.
-
-`React` `Node.js` `Leaflet` `WebSockets`
-
-### [SkyPulse — Weather Dashboard](https://github.com/AbhishekxSharma06/Weather-Dashboard)
-
-A responsive weather app with city search, current conditions, hourly and 7-day forecasts, favorites, and theme and unit controls.
-
-`JavaScript` `Tailwind CSS` `Open-Meteo`
-
-## Current Focus
-
-- Full-stack and AI/ML projects
-- Cloud, DevOps, and scalable systems
-- DSA and core computer science
-- Clear, thoughtful UI/UX
-
-## Toolkit
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-## Connect
-
-<a href="https://discord.gg/abhishek_0631_00012">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
-</a>
-<a href="https://instagram.com/abhishek.sharma_06">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="https://x.com/Abhishekse3106">
-  <img src="https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white" alt="X" />
-</a>
-<a href="https://www.linkedin.com/in/abhishek-sharma-35bb94328/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
