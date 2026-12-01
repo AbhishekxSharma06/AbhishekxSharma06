@@ -1,55 +1,78 @@
-<!-- Replace assets/neon-scene.gif with your own anime / game-inspired GIF or WebP. -->
+<!-- Add your own animations to the profile repository:
+     assets/neon-night-loop.gif  — 3D-style anime/game scene
+     assets/pixel-runner.gif     — small looping game character
+-->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,45:155e75,100:7c3aed&height=190&section=header&text=Abhishek%20Sharma&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Building%20useful%20things%20with%20code&descAlignY=58&descSize=16" width="100%" alt="Abhishek Sharma profile banner" />
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:080C18,48:10284A,100:7026A5&height=190&section=header&text=Abhishek%20Sharma&fontSize=42&fontColor=F4F8FF&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20UI%2FUX%20%7C%20Creative%20Builder&descAlignY=59&descSize=14"
+  width="100%"
+  alt="Abhishek Sharma — software developer"
+/>
 
 <br/>
 
-<a href="https://github.com/AbhishekxSharma06">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=67E8F9&center=true&vCenter=true&width=560&lines=Curious+mind.+Builder's+hands.;Learning+by+making+real+projects.;A+little+neon%2C+a+lot+of+craft." alt="Animated introduction" />
-</a>
+<img
+  src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=2800&pause=850&color=67E8F9&center=true&vCenter=true&width=620&lines=Building+useful+software.;Designing+with+people+in+mind.;Inspired+by+games%2C+anime%2C+and+good+UI."
+  alt="Animated introduction"
+/>
 
 <br/><br/>
 
-<img src="./assets/neon-scene.gif" width="82%" alt="Looping anime-inspired futuristic city scene" />
-
-<br/><br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-AbhishekxSharma06-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/AbhishekxSharma06)
-&nbsp;
-![Profile views](https://komarev.com/ghpvc/?username=AbhishekxSharma06&style=flat-square&color=0891b2&label=VISITORS)
+<img
+  src="./assets/neon-night-loop.gif"
+  width="88%"
+  alt="Looping 3D-style anime-inspired neon city scene"
+/>
 
 </div>
 
 ---
 
-### Hey, I'm Abhishek
+### About
 
-I enjoy building practical projects, figuring out how things work, and getting a little better with every version.
+I’m a developer who enjoys building useful software and polishing the details that make it easier to use. I’m especially interested in thoughtful UI/UX and visual ideas inspired by games and anime.
 
-### What I'm working on
+### Experience
 
-- Making small tools and apps that solve real problems
-- Improving my programming fundamentals through hands-on projects
-- Exploring clean interfaces and thoughtful details
+<!-- Replace this example with real work, internship, freelance, open-source, or project experience. Remove it if it doesn't apply. -->
 
-### Projects
+**[Your role] · [Company or organization]** &nbsp;|&nbsp; `[Month YYYY – Month YYYY]`
 
-Pick a few projects you’re proud of and add a one-line description for each:
+- Built `[feature or product]` using `[tools or technologies]` for `[users or purpose]`.
+- Improved `[specific part of the experience]` by `[clear result, if you can measure it]`.
 
-| Project | What it does |
-| --- | --- |
-| [Weather Dashboard](https://github.com/AbhishekxSharma06/Weather-Dashboard) | Add a short, specific description |
-| [Mess Networking](https://github.com/AbhishekxSharma06/Mess-Networking) | Add a short, specific description |
-| [Python PALB](https://github.com/AbhishekxSharma06/Python-PALB) | Add a short, specific description |
+### Selected projects
 
-### Tools I use
+<!-- Replace each description with one accurate sentence about what you built. -->
 
-`Add your languages` · `Add your frameworks` · `Add your tools`
+- **[Weather Dashboard](https://github.com/AbhishekxSharma06/Weather-Dashboard)** — `[What it does and what you worked on]`
+- **[Mess Networking](https://github.com/AbhishekxSharma06/Mess-Networking)** — `[What it does and what you worked on]`
+- **[Python PALB](https://github.com/AbhishekxSharma06/Python-PALB)** — `[What it does and what you worked on]`
 
----
+### UI/UX & creative interests
+
+- Clear layouts, responsive interfaces, and useful details
+- Game-inspired interaction and visual design
+- Anime art direction, motion, and 3D-style scenes
+
+### Tools & technologies
+
+<!-- List only tools and technologies you actually use. -->
+
+`[Language]` · `[Framework]` · `[Design tool]` · `[Other tool]`
 
 <div align="center">
-  <sub>Learning, building, and shipping one project at a time.</sub>
+
+<img
+  src="./assets/pixel-runner.gif"
+  width="150"
+  alt="Small looping pixel-art game character"
+/>
+
+<br/>
+
+<sub>Always learning. Always building.</sub>
+
 </div>
