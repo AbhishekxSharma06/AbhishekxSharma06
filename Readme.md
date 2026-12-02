@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" alt="Abhishek Sharma — AI/ML • Full-Stack • DevOps" width="100%"/>
 
 <a href="https://github.com/AbhishekxSharma06">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=7DF9FF&center=true&vCenter=true&width=760&height=44&lines=Aspiring+AI%2FML+%26+Full-Stack+DevOps+Engineer;Hackathon+Warrior+%7C+Problem+Solver;Building+real-world%2C+impact-driven+projects;Learn.+Build.+Innovate.+Repeat." alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=FFCF5A&center=true&vCenter=true&width=760&height=44&lines=Aspiring+AI%2FML+%26+Full-Stack+DevOps+Engineer;Hackathon+Warrior+%7C+Problem+Solver;Building+real-world%2C+impact-driven+projects;Learn.+Build.+Innovate.+Repeat." alt="Typing animation"/>
 </a>
 
 <br/><br/>
@@ -16,34 +16,47 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=AbhishekxSharma06&label=PLAYERS+VISITED&color=ff2e97&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=AbhishekxSharma06&label=NAKAMA+VISITED&color=ff7a18&style=for-the-badge" alt="Profile views"/>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2>🎮 PLAYER PROFILE</h2>
+<h2>📜 CHARACTER SHEET</h2>
 
 | | |
 |:--|:--|
-| 🧑‍💻 **Player** | Abhishek Sharma |
-| 🏫 **Guild** | IILM University, Greater Noida |
-| 🎓 **Class** | B.Tech CSE Student |
+| 🧑‍💻 **Name** | Abhishek Sharma |
+| 🏫 **Academy** | IILM University, Greater Noida |
+| 🎓 **Rank** | B.Tech CSE Student |
 | ⚔️ **Main Quest** | AI/ML & Full-Stack DevOps Engineering |
 | 🔭 **Exploring** | Cloud, DevOps, Scalable Systems, Blockchain & Web3 |
 | 🚀 **Building** | Real-world & impact-driven projects |
 | 🧠 **Training** | DSA & Core Computer Science |
-| 🏆 **Achievements** | Hackathons · Innovation · Problem Solving |
-| 🎯 **Final Boss** | AI/ML & Full-Stack DevOps Engineer |
-| 🌱 **Motto** | *Learn. Build. Innovate. Repeat.* |
+| 🏆 **Arena** | Hackathons · Innovation · Problem Solving |
+| 🎯 **Dream** | AI/ML & Full-Stack DevOps Engineer |
+| 🌱 **Nindo** | *Learn. Build. Innovate. Repeat.* |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2>📊 CHARACTER STATS</h2>
+<h2>🌍 CHOOSE YOUR WORLD</h2>
 
-<img src="assets/stats.svg" alt="Character stats" width="85%"/>
+<sub>Four worlds, four disciplines — my skill paths, inspired by the anime that shaped me.</sub>
+
+<br/><br/>
+
+<table>
+  <tr>
+    <td><img src="assets/grand-line.svg" alt="Grand Line — Full-Stack" width="100%"/></td>
+    <td><img src="assets/shinobi-arts.svg" alt="Shinobi Arts — AI/ML" width="100%"/></td>
+  </tr>
+  <tr>
+    <td><img src="assets/survey-corps.svg" alt="Survey Corps — DevOps" width="100%"/></td>
+    <td><img src="assets/magic-knights.svg" alt="Magic Knights — DSA" width="100%"/></td>
+  </tr>
+</table>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2>🎒 INVENTORY · TECH STACK</h2>
+<h2>🎒 GRIMOIRE · TECH STACK</h2>
 
 <b>🗡️ WEAPONS — Languages</b><br/><br/>
 <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
@@ -63,7 +76,7 @@
 <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" alt="FastAPI"/>
 
 <br/><br/>
-<b>🔮 MAGIC — AI & Data</b><br/><br/>
+<b>🔮 CHAKRA — AI & Data</b><br/><br/>
 <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
 <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 <img src="https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
@@ -71,7 +84,7 @@
 <img src="https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white" alt="Anaconda"/>
 
 <br/><br/>
-<b>🏰 VAULTS — Databases & BaaS</b><br/><br/>
+<b>🏰 TREASURY — Databases & BaaS</b><br/><br/>
 <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
@@ -79,7 +92,7 @@
 <img src="https://img.shields.io/badge/CrateDB-009DC7?style=for-the-badge&logo=CrateDB&logoColor=white" alt="CrateDB"/>
 
 <br/><br/>
-<b>⚙️ GEARS — DevOps & Tools</b><br/><br/>
+<b>⚙️ ODM GEAR — DevOps & Tools</b><br/><br/>
 <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
 <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -96,22 +109,22 @@
 <br/><br/>
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2>🗺️ ACTIVE QUESTS</h2>
+<h2>🗺️ MISSION BOARD</h2>
 
-| Quest | Objective | Status |
+| Mission | Objective | Status |
 |:--|:--|:--|
-| 🤖 **Main Quest** | Master AI / ML and build intelligent systems | `IN PROGRESS` |
-| 🌐 **Side Quest** | Become a solid Full-Stack developer | `IN PROGRESS` |
+| 🤖 **S-Rank** | Master AI / ML and build intelligent systems | `IN PROGRESS` |
+| 🌐 **A-Rank** | Become a solid Full-Stack developer | `IN PROGRESS` |
 | ☁️ **Expedition** | Cloud, DevOps & scalable architecture | `EXPLORING` |
-| 🔗 **Secret Area** | Blockchain & Web3 | `EXPLORING` |
+| 🔗 **Hidden Realm** | Blockchain & Web3 | `EXPLORING` |
 | 🧠 **Daily Training** | DSA & core CS fundamentals | `GRINDING` |
-| 🏆 **Arena** | Hackathons & real-world, impact-driven builds | `ALWAYS ON` |
+| 🏆 **Tournament** | Hackathons & real-world, impact-driven builds | `ALWAYS ON` |
 
 <!--
   ⭐ FEATURED PROJECTS (optional) — uncomment and replace REPO_NAME with your repo names
 
 <a href="https://github.com/AbhishekxSharma06/REPO_NAME">
-  <img src="https://github-readme-stats.shion.dev/api/pin/?username=AbhishekxSharma06&repo=REPO_NAME&bg_color=0d0820&title_color=ff2e97&icon_color=00f5ff&text_color=e8e3ff&hide_border=true&border_radius=12" alt="Project"/>
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=AbhishekxSharma06&repo=REPO_NAME&bg_color=0b1030&title_color=ffcf5a&icon_color=ff7a18&text_color=e6e8ff&hide_border=true&border_radius=12" alt="Project"/>
 </a>
 -->
 
@@ -127,22 +140,22 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2>📈 PLAYER STATISTICS</h2>
+<h2>📈 POWER STATISTICS</h2>
 
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=AbhishekxSharma06&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d0820&title_color=ff2e97&icon_color=00f5ff&text_color=e8e3ff&ring_color=ff2e97&border_radius=12" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AbhishekxSharma06&layout=compact&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d0820&title_color=ff2e97&text_color=e8e3ff&border_radius=12" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=AbhishekxSharma06&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0b1030&title_color=ffcf5a&icon_color=ff7a18&text_color=e6e8ff&ring_color=ff7a18&border_radius=12" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AbhishekxSharma06&layout=compact&hide_border=true&include_all_commits=true&count_private=true&bg_color=0b1030&title_color=ffcf5a&text_color=e6e8ff&border_radius=12" alt="Top languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=AbhishekxSharma06&hide_border=true&background=0d0820&ring=ff2e97&fire=ffd86b&currStreakNum=7df9ff&sideNums=e8e3ff&currStreakLabel=ff5fa2&sideLabels=b8a9ff&dates=8a7fb5&border_radius=12" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com/?user=AbhishekxSharma06&hide_border=true&background=0b1030&ring=ff7a18&fire=ffcf5a&currStreakNum=4fe3ff&sideNums=e6e8ff&currStreakLabel=ffcf5a&sideLabels=b8b9e8&dates=8a8cc0&border_radius=12" alt="GitHub streak"/>
 
 <h2>🏆 ACHIEVEMENTS UNLOCKED</h2>
 
-<img src="https://github-profile-trophy.vercel.app/?username=AbhishekxSharma06&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=12&margin-h=12" alt="GitHub trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=AbhishekxSharma06&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=12&margin-h=12" alt="GitHub trophies"/>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2>📡 CONNECT · JOIN MY PARTY</h2>
+<h2>📡 JOIN MY CREW</h2>
 
 <p>Open to collaborations, hackathon teams, and building cool things together.</p>
 
@@ -154,6 +167,6 @@
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E97,50:7B2FF7,100:00F5FF&height=130&section=footer&text=Learn.%20Build.%20Innovate.%20Repeat.&fontSize=22&fontColor=ffffff&fontAlignY=68" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF3B5C,35:FF7A18,70:3DDC97,100:FFCF5A&height=130&section=footer&text=Learn.%20Build.%20Innovate.%20Repeat.&fontSize=22&fontColor=ffffff&fontAlignY=68" width="100%" alt=""/>
 
 </div>
